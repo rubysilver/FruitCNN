@@ -1,0 +1,13 @@
+DATA_DIR = r"C:/Users/Miljenko Krželj/Downloads/fruit360_clean_project/fruits/fruits-360_original-size/fruits-360-original-size"
+CUSTOM_IMAGES_DIR = r"./custom_images"
+OUTPUT_DIR = r"./outputs"
+EPOCHS = 8
+BATCH_SIZE = 32
+VAL_SPLIT = 0.15
+LEARNING_RATE = 1e-3
+WEIGHT_DECAY = 1e-4
+IMG_SIZE = 128
+PATIENCE = 5
+NUM_WORKERS = 4
+RANDOM_SEED = 42
+MODELS_TO_RUN = ["scratch_cnn", "resnet18", "mobilenet_v2", "efficientnet_b0"]
