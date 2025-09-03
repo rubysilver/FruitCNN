@@ -2,6 +2,15 @@
 
 A PyTorch project that trains a **custom CNN (from scratch)** and compares it with **ResNet‑18, MobileNetV2, EfficientNet‑B0** (also trained from scratch) on the **Fruits‑360** dataset. The task is multi‑class image classification of fruits.
 
+## Prerequisites
+
+When you download the project on your local machine, do the following:
+
+1. Download (https://www.kaggle.com/datasets/moltean/fruits) and put the dataset into the project folder. 
+2. Create an /outputs folder.
+
+You're done!
+
 ---
 
 ## 1) Overview
